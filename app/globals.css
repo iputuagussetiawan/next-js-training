@@ -162,6 +162,9 @@
   --shadow-lg: var(--shadow-lg);
   --shadow-xl: var(--shadow-xl);
   --shadow-2xl: var(--shadow-2xl);
+
+
+  --shadow-text: 2px 2px 4px rgba(0, 0, 0, 0.3);
 }
 
 @layer base {
@@ -172,4 +175,16 @@
     @apply bg-background text-foreground;
     font-family: 'DM Sans', system-ui, sans-serif;
   }
+}
+
+@layer utilities {
+  .text-shadow-fixed {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  }
+
+  .border-bottom{
+    border-bottom:1px solid red;
+  }
+
+  
 }
