@@ -12,8 +12,8 @@
   --popover-foreground: oklch(0.1450 0 0);
   --primary: oklch(0.4727 0.0648 142.3582);
   --primary-foreground: oklch(0.9850 0 0);
-  --secondary: oklch(0.9700 0 0);
-  --secondary-foreground: oklch(0.2050 0 0);
+  --secondary: oklch(0.9642 0.0118 133.3769);
+  --secondary-foreground: oklch(0.2520 0 0);
   --muted: oklch(0.9700 0 0);
   --muted-foreground: oklch(0.5560 0 0);
   --accent: oklch(0.9700 0 0);
@@ -162,6 +162,9 @@
   --shadow-lg: var(--shadow-lg);
   --shadow-xl: var(--shadow-xl);
   --shadow-2xl: var(--shadow-2xl);
+
+
+  --shadow-text: 2px 2px 4px rgba(0, 0, 0, 0.3);
 }
 
 @layer base {
@@ -172,4 +175,16 @@
     @apply bg-background text-foreground;
     font-family: 'DM Sans', system-ui, sans-serif;
   }
+}
+
+@layer utilities {
+  .text-shadow-fixed {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  }
+
+  .border-bottom{
+    border-bottom:1px solid red;
+  }
+
+  
 }

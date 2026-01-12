@@ -1,10 +1,11 @@
-import Hero from "@/components/sections/Hero";
-import Image from "next/image";
+import CategoryStories from "@/components/sections/category-stories";
+import HeroSection from "@/components/sections/hero";
 
 export default function Home() {
   return (
     <main>
-      <Hero/>
+      <HeroSection/>
+      <CategoryStories/>
     </main>
   );
 }

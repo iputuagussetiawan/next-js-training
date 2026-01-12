@@ -1,7 +1,7 @@
 import Image from "next/image"
 import { Search } from "lucide-react"
 import { InputGroup, InputGroupAddon, InputGroupInput } from "../ui/input-group"
-import { CustomInput } from "../ui/CustomInput"
+import { CustomInput } from "../ui/my-Input"
 
 export default function HeroSection() {
   return (
