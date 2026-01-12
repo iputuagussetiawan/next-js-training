@@ -1,4 +1,4 @@
-import { UiButtonVariants  } from '@/components/ui/CustomButton'
+import { UiButtonVariants  } from '@/components/ui/my-button'
 import { cn } from '@/lib/utils'
 
 import Image from 'next/image'
